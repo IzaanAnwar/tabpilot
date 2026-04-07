@@ -1,0 +1,8 @@
+{
+  "actions": [
+    { "type": "goto", "site": "google", "waitUntil": "domcontentloaded" },
+    { "type": "sleep", "ms": 1000 },
+    { "type": "screenshot", "name": "google-home", "fullPage": true }
+  ]
+}
+

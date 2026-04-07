@@ -1,0 +1,8 @@
+{
+  "actions": [
+    { "type": "goto", "site": "linkedin", "waitUntil": "domcontentloaded" },
+    { "type": "sleep", "ms": 1000 },
+    { "type": "screenshot", "name": "linkedin-home", "fullPage": true }
+  ]
+}
+

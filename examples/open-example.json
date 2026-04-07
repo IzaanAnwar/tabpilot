@@ -1,0 +1,9 @@
+{
+  "actions": [
+    { "type": "goto", "url": "https://example.com", "waitUntil": "domcontentloaded" },
+    { "type": "sleep", "ms": 500 },
+    { "type": "extractText", "name": "h1", "target": { "kind": "selector", "selector": "h1" } },
+    { "type": "screenshot", "name": "example", "fullPage": true }
+  ]
+}
+

@@ -1,0 +1,13 @@
+{
+  "actions": [
+    { "type": "goto", "site": "google", "waitUntil": "domcontentloaded" },
+    {
+      "type": "fill",
+      "target": { "kind": "selector", "selector": "textarea[name=\"q\"]" },
+      "value": "playwright persistent context"
+    },
+    { "type": "press", "key": "Enter" },
+    { "type": "sleep", "ms": 1000 },
+    { "type": "screenshot", "name": "google-results", "fullPage": true }
+  ]
+}
