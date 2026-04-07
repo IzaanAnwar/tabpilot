@@ -1,10 +1,10 @@
 {
-  "name": "codex-web-agent",
+  "name": "tabpilot",
   "version": "1.0.0",
   "description": "A minimal Playwright-based web automation agent that Codex can drive via CLI/HTTP.",
   "main": "dist/cli.js",
   "bin": {
-    "codex-web-agent": "dist/cli.js"
+    "tabpilot": "dist/cli.js"
   },
   "scripts": {
     "dev": "tsx src/cli.ts",

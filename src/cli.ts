@@ -22,7 +22,7 @@ function resolveJsonFile(filePath: string): unknown {
 
 async function main() {
   await yargs(hideBin(process.argv))
-    .scriptName("web-agent")
+    .scriptName("tabpilot")
     .command(
       "start",
       "Start the local Playwright agent server (keeps the browser open)",
@@ -51,7 +51,7 @@ async function main() {
         });
 
         // eslint-disable-next-line no-console
-        console.log(`web-agent server: ${server.url}`);
+        console.log(`tabpilot server: ${server.url}`);
         // eslint-disable-next-line no-console
         console.log(`profileDir: ${path.resolve(argv.profileDir)}`);
         // eslint-disable-next-line no-console

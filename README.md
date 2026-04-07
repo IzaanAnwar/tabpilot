@@ -1,4 +1,4 @@
-# codex-web-agent
+# tabpilot
 
 A minimal Playwright + TypeScript web automation agent meant to be used with **Codex** as the “brain”.
 
@@ -17,7 +17,6 @@ Prereqs:
 
 Install deps:
 ```bash
-cd codex-web-agent
 npm i
 ```
 
@@ -59,13 +58,13 @@ macOS (launch Chrome with a dedicated user-data-dir):
 
 Then start the agent server in CDP mode:
 ```bash
-codex-web-agent start --connectCdp http://127.0.0.1:9222
+tabpilot start --connectCdp http://127.0.0.1:9222
 ```
 
 Notes:
 - In CDP mode, `--profileDir/--browser/--headless` are mostly irrelevant (Chrome is already running).
 - This is the best option if Google sign-in blocks the Playwright-launched browser.
-- `codex-web-agent close` will disconnect the agent; it should not close your Chrome.
+- `tabpilot close` will disconnect the agent; it should not close your Chrome.
 
 2) Navigate to a known site key
 ```bash
@@ -98,13 +97,13 @@ Run:
 
 If you publish this package to npm, users can install globally and run:
 ```bash
-codex-web-agent start
+tabpilot start
 ```
 
 Local “install as bin” (without publishing):
 ```bash
 npm link
-codex-web-agent --help
+tabpilot --help
 ```
 
 ## API
@@ -125,7 +124,7 @@ Typical loop:
 3) Run `apply`
 4) Repeat until done
 
-See `codex-web-agent/docs/controller.md` for a copy/paste controller workflow and prompt template.
+See `docs/controller.md` for a copy/paste controller workflow and prompt template.
 
 Convenience (macOS/Linux):
 ```bash
@@ -135,7 +134,7 @@ Convenience (macOS/Linux):
 ### One-loop automation (Codex CLI as the planner)
 If you have the `codex` CLI installed and logged in, you can run a basic automated loop:
 ```bash
-codex-web-agent agent run --goal "Search YouTube for DIY office desk build videos and list the top 10 titles" --maxSteps 3
+tabpilot agent run --goal "Search YouTube for DIY office desk build videos and list the top 10 titles" --maxSteps 3
 ```
 
 This runs: `snapshot` → calls `codex exec` to generate the next action JSON → `apply` → repeat.
@@ -161,7 +160,7 @@ You can also force confirmation for any click/press by adding:
 
 Disable the gate (not recommended):
 ```bash
-codex-web-agent start --confirm off
+tabpilot start --confirm off
 ```
 
 ## Action JSON
